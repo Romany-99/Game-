@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "text": "What is the capital of France?",
+    "options": [
+      "Paris",
+      "Lyon",
+      "Marseille",
+      "Nice"
+    ],
+    "answer": 0,
+    "topic": "Geography",
+    "difficulty": "easy"
+  },
+  {
+    "id": 2,
+    "text": "Who wrote 'Romeo and Juliet'?",
+    "options": [
+      "Shakespeare",
+      "Homer",
+      "Dante",
+      "Tolstoy"
+    ],
+    "answer": 0,
+    "topic": "Literature",
+    "difficulty": "easy"
+  },
+  {
+    "id": 3,
+    "text": "What is 12*12?",
+    "options": [
+      "144",
+      "132",
+      "156",
+      "124"
+    ],
+    "answer": 0,
+    "topic": "Math",
+    "difficulty": "easy"
+  },
+  {
+    "id": 4,
+    "text": "In which year did World War II end?",
+    "options": [
+      "1945",
+      "1939",
+      "1918",
+      "1950"
+    ],
+    "answer": 0,
+    "topic": "History",
+    "difficulty": "medium"
+  },
+  {
+    "id": 5,
+    "text": "What is the derivative of sin(x)?",
+    "options": [
+      "cos(x)",
+      "-cos(x)",
+      "sin(x)",
+      "-sin(x)"
+    ],
+    "answer": 0,
+    "topic": "Math",
+    "difficulty": "hard"
+  }
+]

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600">
+  <style>
+    .r{fill:#e6e6e6;stroke:#999;stroke-width:1}
+    .label{font:12px sans-serif; fill:#222}
+  </style>
+  <g id="row1">
+    <rect id="region_1" class="r" x="0" y="0" width="200" height="120"/>
+    <rect id="region_2" class="r" x="200" y="0" width="200" height="120"/>
+    <rect id="region_3" class="r" x="400" y="0" width="200" height="120"/>
+    <rect id="region_4" class="r" x="600" y="0" width="200" height="120"/>
+    <rect id="region_5" class="r" x="800" y="0" width="200" height="120"/>
+    <rect id="region_6" class="r" x="1000" y="0" width="200" height="120"/>
+  </g>
+  <g id="row2">
+    <rect id="region_7" class="r" x="0" y="120" width="200" height="120"/>
+    <rect id="region_8" class="r" x="200" y="120" width="200" height="120"/>
+    <rect id="region_9" class="r" x="400" y="120" width="200" height="120"/>
+    <rect id="region_10" class="r" x="600" y="120" width="200" height="120"/>
+    <rect id="region_11" class="r" x="800" y="120" width="200" height="120"/>
+    <rect id="region_12" class="r" x="1000" y="120" width="200" height="120"/>
+  </g>
+  <g id="row3">
+    <rect id="region_13" class="r" x="0" y="240" width="200" height="120"/>
+    <rect id="region_14" class="r" x="200" y="240" width="200" height="120"/>
+    <rect id="region_15" class="r" x="400" y="240" width="200" height="120"/>
+    <rect id="region_16" class="r" x="600" y="240" width="200" height="120"/>
+    <rect id="region_17" class="r" x="800" y="240" width="200" height="120"/>
+    <rect id="region_18" class="r" x="1000" y="240" width="200" height="120"/>
+  </g>
+  <g id="row4">
+    <rect id="region_19" class="r" x="0" y="360" width="200" height="120"/>
+    <rect id="region_20" class="r" x="200" y="360" width="200" height="120"/>
+    <rect id="region_21" class="r" x="400" y="360" width="200" height="120"/>
+    <rect id="region_22" class="r" x="600" y="360" width="200" height="120"/>
+    <rect id="region_23" class="r" x="800" y="360" width="200" height="120"/>
+    <rect id="region_24" class="r" x="1000" y="360" width="200" height="120"/>
+  </g>
+  <g id="row5">
+    <rect id="region_25" class="r" x="0" y="480" width="200" height="120"/>
+    <rect id="region_26" class="r" x="200" y="480" width="200" height="120"/>
+    <rect id="region_27" class="r" x="400" y="480" width="200" height="120"/>
+    <rect id="region_28" class="r" x="600" y="480" width="200" height="120"/>
+    <rect id="region_29" class="r" x="800" y="480" width="200" height="120"/>
+    <rect id="region_30" class="r" x="1000" y="480" width="200" height="120"/>
+  </g>
+  <g id="labels">
+    <text x="100" y="60" class="label">1</text>
+    <text x="300" y="60" class="label">2</text>
+    <text x="500" y="60" class="label">3</text>
+    <text x="700" y="60" class="label">4</text>
+    <text x="900" y="60" class="label">5</text>
+    <text x="1100" y="60" class="label">6</text>
+    <text x="100" y="180" class="label">7</text>
+    <text x="300" y="180" class="label">8</text>
+    <text x="500" y="180" class="label">9</text>
+    <text x="700" y="180" class="label">10</text>
+    <text x="900" y="180" class="label">11</text>
+    <text x="1100" y="180" class="label">12</text>
+    <text x="100" y="300" class="label">13</text>
+    <text x="300" y="300" class="label">14</text>
+    <text x="500" y="300" class="label">15</text>
+    <text x="700" y="300" class="label">16</text>
+    <text x="900" y="300" class="label">17</text>
+    <text x="1100" y="300" class="label">18</text>
+    <text x="100" y="420" class="label">19</text>
+    <text x="300" y="420" class="label">20</text>
+    <text x="500" y="420" class="label">21</text>
+    <text x="700" y="420" class="label">22</text>
+    <text x="900" y="420" class="label">23</text>
+    <text x="1100" y="420" class="label">24</text>
+    <text x="100" y="540" class="label">25</text>
+    <text x="300" y="540" class="label">26</text>
+    <text x="500" y="540" class="label">27</text>
+    <text x="700" y="540" class="label">28</text>
+    <text x="900" y="540" class="label">29</text>
+    <text x="1100" y="540" class="label">30</text>
+  </g>
+</svg>
